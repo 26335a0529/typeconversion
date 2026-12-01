@@ -1,5 +1,5 @@
 # typeconversion
-#explicit conversion
+#EXPLICIT CONVERSION
 a = 10
 b = 20.5
 c = "30"
@@ -15,7 +15,7 @@ print(str(a))
 
 # Boolean conversion
 print(bool(a))
-#implicit conversion
+#IMPLICIT CONVERSION
 a=5
 b=5.5
 c=a+b
